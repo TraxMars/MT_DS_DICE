@@ -1,0 +1,120 @@
+{
+  "verified_date": "2026-12-02",
+  "formal_runs": [
+    {
+      "dataset": "LA",
+      "seed": 42,
+      "iterations": 15000,
+      "validation_count": 72,
+      "test_nms0": {
+        "dice": 0.8919780194933715,
+        "jc": 0.8062766447693643,
+        "hd95": 10.468695254667944,
+        "asd": 2.8706097757775053
+      },
+      "artifact_sha256": {
+        "config.json": "9e36c5633e7b5c304a77515cb2b4b2ff64981dd0eed83830f04acf4ca4af6d94",
+        "best_metrics.json": "cd6be42bb59ddf33f0464caaf31b778a279f53adc4bdf4fc1de79f4ddf8eb722",
+        "test_metrics.json": "3e1d8ae838c8cde7a3839fbbf5aa985b059d36638f9ab6ac356a67a017fd3c5f",
+        "training_metrics.csv": "7f92386c07ceb36efb6357c12f16cf2c489d51190d97ae5e0afc918b40f72f90",
+        "validation_metrics.jsonl": "a269dfc67b59a1d19790d9afd2f6369e471fd8d2bdc1c614b68ea64531f5f75b"
+      }
+    },
+    {
+      "dataset": "Pancreas",
+      "seed": 42,
+      "iterations": 15000,
+      "validation_count": 72,
+      "test_nms0": {
+        "dice": 0.8049411859215303,
+        "jc": 0.6776540757125987,
+        "hd95": 6.026525093015076,
+        "asd": 1.9797776832317928
+      },
+      "artifact_sha256": {
+        "config.json": "bc7b0793eabcdcf4a2eef639ea96eaa565f9214bcf005a455e0ef2a610f13961",
+        "best_metrics.json": "6cbc7e41f9cd3b4804e63ce5e9334b950c51ac08d7163ea695ff8fae84f6290b",
+        "test_metrics.json": "be03e587f4778d5952b37acbe30e1315ad8e1fd7a723bbdeffe3a3dfad82a232",
+        "training_metrics.csv": "386a5ccc2f8cdfbb3463728ad9d137442b819a85fbb9b135dc034f3653dc12ea",
+        "validation_metrics.jsonl": "8efdc2fab6bf4f78503e9cd10b62236b5126675498e611e31a9326cb03a23d57"
+      }
+    },
+    {
+      "dataset": "LA",
+      "seed": 500,
+      "iterations": 15000,
+      "validation_count": 72,
+      "test_nms0": {
+        "dice": 0.895909417797801,
+        "jc": 0.812585712388097,
+        "hd95": 9.44549040896018,
+        "asd": 2.172621915374088
+      },
+      "artifact_sha256": {
+        "config.json": "17b7fedeaf3df1af63e05c5f7916761ec433d1354ada4f52b50d2d6d57071aa6",
+        "best_metrics.json": "1798938e0176ddb1e02bb134d5464f53df1e800eb8849d1f599442efa67a0ce1",
+        "test_metrics.json": "86be5b0fc0ac178c774e8bb2fc6a15ed0b323ede1aa57cc7ef1de8f728ea4e3e",
+        "training_metrics.csv": "3fa87f18a359e6a4fc8af0bc510de5ad4fbe060a449762641ccc706afb56e63f",
+        "validation_metrics.jsonl": "e9f1cfaade53aaffe279ca9e13ba6d1f6726a22f438d3461a21a02c68b8aa7f6"
+      }
+    },
+    {
+      "dataset": "Pancreas",
+      "seed": 500,
+      "iterations": 15000,
+      "validation_count": 72,
+      "test_nms0": {
+        "dice": 0.8060692527649016,
+        "jc": 0.6789370801452941,
+        "hd95": 5.979875405484252,
+        "asd": 1.4740232034453435
+      },
+      "artifact_sha256": {
+        "config.json": "d9aba1759d68159679641dc4b1d749315acb381e79b6f9f7b7416ac7ba26c7c4",
+        "best_metrics.json": "63a59575333e6f911e870a6e1ecfcc3174341e0e379f22c5f7394b6ea864b7fa",
+        "test_metrics.json": "d0f038ccaa3071c1d256d22666863ed34573b1c1e86d064f51b0c9853038d5cf",
+        "training_metrics.csv": "7687421651ccd0230a25b3d4af272062215c1f3f36339bbd5a14abfd7878b7f6",
+        "validation_metrics.jsonl": "14a8c695b4850c664a12943f086f0ecb6c6a65b013a0b916aceecebd46691b22"
+      }
+    },
+    {
+      "dataset": "LA",
+      "seed": 1337,
+      "iterations": 15000,
+      "validation_count": 72,
+      "test_nms0": {
+        "dice": 0.8934656746595578,
+        "jc": 0.80832633491306,
+        "hd95": 7.297065833066088,
+        "asd": 1.7630170959002598
+      },
+      "artifact_sha256": {
+        "config.json": "6dd4fad8c70b92c2a5726525951bfca85a35d92d50ab7a07b5ce588f38a648bc",
+        "best_metrics.json": "b678141cea740cca7d059062a2ccec100d74a908942a2ef66bdb39d2c3bbdbf5",
+        "test_metrics.json": "6c944471a789ad85040a62472fdba1a48659d71a5f22e27869ef352d87bbb7bf",
+        "training_metrics.csv": "f390ea6e3271b04305871f86687552b92fba758fb87fad54c49fe172002aabd6",
+        "validation_metrics.jsonl": "10e5b1ddf053a5072bd27085ae9555045e7b29d3b105d80320e1ea0264030f46"
+      }
+    },
+    {
+      "dataset": "Pancreas",
+      "seed": 1337,
+      "iterations": 15000,
+      "validation_count": 72,
+      "test_nms0": {
+        "dice": 0.8080422555841386,
+        "jc": 0.6816188421816591,
+        "hd95": 5.9286608731148664,
+        "asd": 1.7373152471708895
+      },
+      "artifact_sha256": {
+        "config.json": "eee628a8a3d0fc8d484f821f2fbc35026cc7f13c6252a9437724822e86932a9e",
+        "best_metrics.json": "44c6b2ff98b2a3a152cf1ecf268b9b4f889811aae4e381c7cf9fbe1b87aa3ee4",
+        "test_metrics.json": "25c6232578aed84ac8caf0c7fe8a5c6c5182c0c709f5d4048fe5587aaec5ed5e",
+        "training_metrics.csv": "49568ec6afd3ca86fa46ca13a0065eb4ce9c12ec34c5d3e37bd6b7e52cf98333",
+        "validation_metrics.jsonl": "6de3ce87b79cd4917ccd210c3fe413feb7bd6b42ac8a2e2c5a58c5e07fffd982"
+      }
+    }
+  ],
+  "note": "Per-case SD in original metrics is distinct from sample SD across training seeds."
+}
